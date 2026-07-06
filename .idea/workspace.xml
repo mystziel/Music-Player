@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="700a262d-dbd5-472b-a27e-2e0e4c2fec70" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/musicplayer/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/musicplayer/controller/MusicController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/musicplayer/dao/FavoriteDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/musicplayer/dao/JPAUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/musicplayer/dao/MusicDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/musicplayer/model/Favorite.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/musicplayer/model/Music.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/musicplayer/player/MP3Player.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/persistence.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_audio/Song 1.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_audio/Song 10.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_audio/Song 11.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_audio/Song 2.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_audio/Song 3.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_audio/Song 4.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_audio/Song 5.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_audio/Song 6.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_audio/Song 7.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_audio/Song 8.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_audio/Song 9.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_image/Song 1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_image/Song 10.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_image/Song 11.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_image/Song 2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_image/Song 3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_image/Song 4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_image/Song 5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_image/Song 6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_image/Song 7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_image/Song 8.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_image/Song 9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_lyrics/Song 1.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_lyrics/Song 10.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_lyrics/Song 11.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_lyrics/Song 2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_lyrics/Song 3.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_lyrics/Song 4.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_lyrics/Song 5.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_lyrics/Song 6.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_lyrics/Song 7.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_lyrics/Song 8.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/music_lyrics/Song 9.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/nbactions.xml" beforeDir="false" afterPath="$PROJECT_DIR$/nbactions.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/musicplayer/MusicPlayer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/musicplayer/view/MainFrame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/musicplayer/view/MainFrame.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/musicplayer/view/PlayerPanel.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/musicplayer/view/PlayerPanel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/musicplayer/view/PlaylistPanel.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/musicplayer/view/PlaylistPanel.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;mystziel&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/phiaramirez/MusicPlayer.git&quot;,
+    &quot;accountId&quot;: &quot;f5cfd60e-cc6b-4ee4-b355-92aea0c33b25&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000006291904024" />
+      <entry key="MS500" value="1.0575117281640547" />
+      <entry key="S2" value="1.4897101487934634" />
+      <entry key="S5" value="1.7515807390364921" />
+      <entry key="S10" value="1.8669394898629748" />
+      <entry key="S30" value="1.9659614427609093" />
+      <entry key="S60" value="2.088029349938007" />
+      <entry key="M2" value="2.3221606855984565" />
+      <entry key="M5" value="2.648848816818996" />
+      <entry key="M10" value="3.0580409181945387" />
+      <entry key="M15" value="3.8505449602733566" />
+      <entry key="M30" value="7.100428726114384" />
+      <entry key="H1" value="11.792351265860233" />
+      <entry key="H2" value="15.907743486525344" />
+      <entry key="H4" value="18.65475457664422" />
+      <entry key="D1" value="21.395577658693302" />
+      <entry key="W1" value="21.912428952912983" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.7394045556677147E-131" />
+      <entry key="S10" value="5.839538396309712E-66" />
+      <entry key="S30" value="2.8520969629678415E-22" />
+      <entry key="S60" value="2.3876678190010083E-11" />
+      <entry key="M2" value="6.911431460114199E-6" />
+      <entry key="M5" value="0.013523784437293416" />
+      <entry key="M10" value="0.19167378636790508" />
+      <entry key="M15" value="0.4954974132118799" />
+      <entry key="M30" value="1.3578001391616545" />
+      <entry key="H1" value="2.3080863862867207" />
+      <entry key="H2" value="3.031019702285882" />
+      <entry key="H4" value="3.4798167185346505" />
+      <entry key="D1" value="3.907858085402919" />
+      <entry key="W1" value="3.986696652992606" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9460582544834633" />
+      <entry key="MS500" value="1.046085382020269" />
+      <entry key="S2" value="1.486093531957186" />
+      <entry key="S5" value="1.7499515427378485" />
+      <entry key="S10" value="1.8660847183620393" />
+      <entry key="S30" value="1.9656624479974458" />
+      <entry key="S60" value="2.0878624929385623" />
+      <entry key="M2" value="2.3220657634507766" />
+      <entry key="M5" value="2.6622571605958596" />
+      <entry key="M10" value="3.2491384206349956" />
+      <entry key="M15" value="4.344954115868383" />
+      <entry key="M30" value="8.456507658712813" />
+      <entry key="H1" value="14.098847262642428" />
+      <entry key="H2" value="18.937672559869107" />
+      <entry key="H4" value="22.13393131339482" />
+      <entry key="D1" value="25.303313731374374" />
+      <entry key="W1" value="25.899107767440537" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FzhBsUD90ND08Xz5m8wlQG9a9G" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "Application.MusicPlayer.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/scavm/IdeaProjects/MusicPlayer/src/main/resources/music_image",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "configurable.group.editor",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\scavm\IdeaProjects\MusicPlayer\src\main\resources\music_image" />
+      <recent name="C:\Users\scavm\IdeaProjects\MusicPlayer\src\main\resources\music_audio" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\scavm\IdeaProjects\MusicPlayer\src\main\resources\music_lyrics" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="700a262d-dbd5-472b-a27e-2e0e4c2fec70" name="Changes" comment="" />
+      <created>1783083674605</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783083674605</updated>
+      <workItem from="1783083675837" duration="7936000" />
+      <workItem from="1783263192488" duration="13000" />
+      <workItem from="1783263221811" duration="10000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
